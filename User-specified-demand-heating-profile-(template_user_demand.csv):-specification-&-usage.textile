@@ -16,4 +16,4 @@ Specification and usage of the template_user_demand.csv file:
   with excel, the date format of column 1 might/will change to something like "d/m/yy hh:mm". This
   file will not be able to load in the MapEditor. Please update the date format as specified in this
   file before saving as a "*.csv" file
-# Template file: 
+# Template file: https://365tno.sharepoint.com/:x:/r/teams/P060.55186/TeamDocuments/Team/NWN%20Design%20Toolkit/3%20Application%20and%20Support/3.3%20Training%20and%20Education/Toolkit%20PoC%20Course/template_user_demand_profile.csv?d=w144964f35e9d48d3bae863a3874d86ee&csf=1&web=1&e=c6xqyr
