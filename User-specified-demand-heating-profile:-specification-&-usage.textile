@@ -4,12 +4,12 @@ File and data format specification:
 - The file should contain hourly heat demand profile data for 1 year
 - The file must contain 2 columns namely "datetime" and "name_of_your_profile"
 - "datetime": 
- -- this column contains the hourly time horizon
- -- cell format must be "dd-mm-yyyy hh:mm", example "01-01-2019 10:00"
+ * this column contains the hourly time horizon
+ * cell format must be "dd-mm-yyyy hh:mm", example "01-01-2019 10:00"
 - "name_of_your_profile": 
- -- this is a user specified name for the profile
- -- this column contains the heat demand values in kW or MW
- -- IMPORTANT, when this user defined profile is used in the MapEditor
+ * this is a user specified name for the profile
+ * this column contains the heat demand values in kW or MW
+ * IMPORTANT, when this user defined profile is used in the MapEditor
     ("Set profile of InportIn: In"), ensure that the correct unit selected in "Quantity and Unit" 
     (kW or MW) to match the units of the user defined profile data
 - The file must be saved as: CSV (Comma delimited)(*.csv)  
