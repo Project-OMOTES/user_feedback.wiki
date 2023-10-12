@@ -7,7 +7,7 @@ File and data format specification:
  * this column contains the hourly time horizon
  * cell format must be "dd-mm-yyyy hh:mm", example "01-01-2019 10:00"
 # "name_of_your_profile": 
- * this is a user specified name for the profile
+ bq. * this is a user specified name for the profile
  * this column contains the heat demand values in kW or MW
  * IMPORTANT, when this user defined profile is used in the MapEditor
     ("Set profile of InportIn: In"), ensure that the correct unit selected in "Quantity and Unit" 
