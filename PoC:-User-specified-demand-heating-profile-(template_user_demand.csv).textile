@@ -1,4 +1,6 @@
 Specification and usage of the template_user_demand.csv file:
+[template_user_demand_profile.xlsx](https://github.com/Nieuwe-Warmte-Nu/user_feedback/files/13070381/template_user_demand_profile.xlsx)
+
 
 # The file should contain hourly heat demand profile data for 1 year (8760 timesteps)
 # The file must contain at least 2 columns namely "datetime" and one or more "name_of_your_profile" columns
