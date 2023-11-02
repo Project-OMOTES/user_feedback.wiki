@@ -1,18 +1,18 @@
 Specification and usage of the "Template_user_demand.csv":https://github.com/Nieuwe-Warmte-Nu/user_feedback/files/13070664/Template_user_demand_profile.xlsx file:
 
-# The file should contain hourly heat demand profile data for 1 year (8760 timesteps)
-# The file must contain at least 2 columns namely "datetime" and one or more "name_of_your_profile" columns
+# The file should contain hourly heat demand profile data for 1 year (8760 timesteps).
+# The file must contain at least 2 columns namely "datetime" and one or more "name_of_your_profile" columns.
 # "datetime": 
  - this column contains the hourly time horizon
  - cell format must be "dd-mm-yyyy hh:mm", example "01-01-2019 10:00". You can set this format by selecting the column, right mouse click->format cells->Costum->type->select from list or type "dd-mm-yyyy hh:mm" yourself.
 # "name_of_your_profile": 
- - this is a user specified name for the profile
- - this column contains the heat demand values in kW or MW
+ - this is a user specified name for the profile.
+ - this column contains the heat demand values in kW or MW.
  - IMPORTANT, when this user defined profile is used in the MapEditor ("Set profile of InportIn: In"), 
    ensure that the correct unit selected in "Quantity and Unit" 
-   (kW or MW) to match the units of the user defined profile data
-# The file must be saved as: CSV (Comma delimited)(*.csv)  
+   (kW or MW) to match the units of the user defined profile data.
+# The file must be saved as: CSV (Comma delimited)(*.csv).
 # IMPORTANT, once the file is closed and opened afterwards (for editing of the data for an example)
   with excel, the date format of column 1 might/will change to something like "d/m/yy hh:mm". This
   file will not be able to load in the MapEditor. Please update the date format as specified in this
-  file before saving as a "*.csv" file
+  file before saving as a "*.csv" file.
