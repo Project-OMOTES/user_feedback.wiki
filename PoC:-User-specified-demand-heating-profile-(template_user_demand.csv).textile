@@ -1,4 +1,4 @@
-Specification and usage of the "Template_user_demand.csv":https://github.com/Nieuwe-Warmte-Nu/user_feedback/files/13070664/Template_user_demand_profile.xlsx and "Template_user_demand_profile.csv":https://github.com/user-attachments/files/20819794/Template_user_demand_profile.csv file:
+Specification and usage of the "Template_user_demand_profile.csv":https://github.com/user-attachments/files/20819794/Template_user_demand_profile.csv and  file:
 
 # The file should contain hourly heat demand profile data for 1 year (8760 timesteps).
 # The file must contain at least 2 columns namely "datetime" and one or more "name_of_your_profile" columns.
@@ -16,3 +16,4 @@ Specification and usage of the "Template_user_demand.csv":https://github.com/Nie
 # IMPORTANT, once the file is closed and opened afterwards (for editing of the data for an example)
   with excel, the date format of column 1 might/will change to something like "d/m/yy hh:mm". This
   file will not be able to load in the MapEditor. Please update the date format as specified in this file before saving as a "*.csv" file.
+
