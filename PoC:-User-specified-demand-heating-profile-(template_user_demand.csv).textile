@@ -4,7 +4,7 @@ Specification and usage of the "Template_user_demand.csv":https://github.com/Nie
 # The file must contain at least 2 columns namely "datetime" and one or more "name_of_your_profile" columns.
 # "datetime": 
  - this column contains the hourly time horizon
- - cell format must be "dd-mm-yyyy hh:mm", example "01-01-2019 10:00".
+ - cell format must be "dd-mm-yyyy h:mm", example "01-01-2019 10:00".
  - one can set this format by selecting the column, right mouse click->format cells->Costum->type->select from list or type "dd-mm-yyyy hh:mm".
 # "name_of_your_profile": 
  - this is a user specified name for the profile.
