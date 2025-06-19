@@ -15,7 +15,4 @@ Specification and usage of the "Template_user_demand.csv":https://github.com/Nie
 # The file must be saved as: CSV (Comma delimited)(*.csv).
 # IMPORTANT, once the file is closed and opened afterwards (for editing of the data for an example)
   with excel, the date format of column 1 might/will change to something like "d/m/yy hh:mm". This
-  file will not be able to load in the MapEditor. Please update the date 
-[Template_user_demand_profile.csv](https://github.com/user-attachments/files/20819778/Template_user_demand_profile.csv)
-format as specified in this
-  file before saving as a "*.csv" file.
+  file will not be able to load in the MapEditor. Please update the date format as specified in this file before saving as a "*.csv" file.
