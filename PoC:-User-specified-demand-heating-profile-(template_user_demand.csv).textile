@@ -17,3 +17,4 @@ Specification and usage of the "Template_user_demand_profile.csv":https://github
   with excel, the date format of column 1 might/will change to something like "d/m/yy hh:mm". This
   file will not be able to load in the MapEditor. Please update the date format as specified in this file before saving as a "*.csv" file.
 
+"Template_user_demand_profile.xlsx":https://github.com/user-attachments/files/20819837/Template_user_demand_profile.xlsx
